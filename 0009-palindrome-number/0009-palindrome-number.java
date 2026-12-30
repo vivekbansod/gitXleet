@@ -5,6 +5,9 @@ class Solution {
         int rev= 0;
         int newx = x;
 
+if(x<0){
+    return false;
+}
 
         while(x>0){
 
