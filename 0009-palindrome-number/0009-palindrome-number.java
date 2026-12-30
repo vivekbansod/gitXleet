@@ -15,11 +15,7 @@ class Solution {
 
 
         }
-           if(newx==rev){
-            return true;
-        }else{
-            return false;
-        }
+       return newx==rev;
      
     }
 }
